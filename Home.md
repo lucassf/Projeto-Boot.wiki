@@ -1,0 +1,1 @@
+Neste wiki estarão todos os detalhes acerca da construção do projeto de anotações, incluindo as alterações realizadas durante a implementação de cada versão.
