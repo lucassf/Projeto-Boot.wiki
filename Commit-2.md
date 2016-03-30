@@ -1,4 +1,4 @@
-Crioram-se as classes EditAnnotation, SearchDialog e FieldFilter. Alteraram-se as classes Annotation, MainFrame e Search.
+Criaram-se as classes EditAnnotation, SearchDialog e FieldFilter. Alteraram-se as classes Annotation, MainFrame e Search.
 
 EditAnnotation: Contem um vetor com todas as anotações do usuário e possui métodos para criar, deletar e editar uma anotação. Somente o método de criação foi implementado.
 
