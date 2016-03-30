@@ -10,7 +10,7 @@ d - deletar
 
 As classes implementadas nesta versão são:  
 
-class annotation{  
+class Annotation{  
 String title  
 String text  
 Date creation, lastmodification  
