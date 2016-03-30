@@ -14,7 +14,7 @@ class annotation{
 String title  
 String text  
 Date creation, lastmodification  
-Vecotr<String> Metatag  
+Vector<String> Metatag  
   
 Funções para pegar e alterar os atributos das variáveis (getters e setters)  
  }  
