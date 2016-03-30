@@ -1,1 +1,1 @@
-Neste wiki estarão todos os detalhes acerca da construção do projeto de anotações, incluindo as alterações realizadas entre cada comit.
+Neste wiki estarão todos os detalhes acerca da construção do projeto de anotações, incluindo as alterações realizadas entre cada commit.
