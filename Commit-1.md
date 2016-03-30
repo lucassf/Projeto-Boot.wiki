@@ -1,4 +1,6 @@
-Criou-se as classes MainFrame, Search, Annotation,  TextAreaFilter.
+Criou-se as classes Main, MainFrame, Search, Annotation,  TextAreaFilter.
+
+Main: Classe principal responsável por inicializar a primeira tela, neste caso, "MainFrame".
 
 MainFrame: Tela principal que contém campos para que o usuário coloque conteúdo e tags para sua anotação. Os botões não possuem funcionalidades, mas o conteúdo do campo de texto é filtrado com "TextAreaFilter".
 
